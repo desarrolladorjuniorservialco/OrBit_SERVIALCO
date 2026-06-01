@@ -48,7 +48,7 @@ export function StatusBadge({ status }: StatusBadgeProps) {
 
   return (
     <span
-      className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-sm border ${bgClass} ${textClass} ${borderClass} font-nunito text-[11px] font-semibold tracking-wider uppercase leading-none`}
+      className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border ${bgClass} ${textClass} ${borderClass} font-nunito text-[10px] font-bold tracking-widest uppercase leading-none`}
     >
       <span className={`w-1.5 h-1.5 rounded-full ${dotClass}`} />
       {labelText}

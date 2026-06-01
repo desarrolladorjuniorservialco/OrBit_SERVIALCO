@@ -42,10 +42,10 @@ export function Header() {
         </button>
 
         <div className="hidden sm:block">
-          <span className="font-sans text-xs font-semibold text-text-subtle uppercase tracking-wider">
+          <span className="font-nunito text-[11px] font-semibold text-text-subtle uppercase tracking-widest">
             Consola de Gestión
           </span>
-          <h1 className="font-sans text-base font-bold text-text-strong">
+          <h1 className="font-nunito text-base font-extrabold text-text-strong leading-tight">
             Redes de Fibra Óptica OrBit
           </h1>
         </div>
