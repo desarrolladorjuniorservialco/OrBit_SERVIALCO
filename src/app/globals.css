@@ -1,0 +1,118 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap");
+@import "tailwindcss";
+
+:root {
+  /* Colores */
+  --color-corp-navy-deep: #062b5b;
+  --color-corp-navy-mid: #0d4d9b;
+  --color-corp-navy-bright: #1e88e5;
+  --color-servialco-green: #7ac943;
+  --color-alert-amber: #f59e0b;
+  --color-alert-red: #dc2626;
+  --color-alert-orange: #ea580c;
+  --color-accent-purple: #7c3aed;
+  --color-accent-teal: #0d9488;
+
+  /* Variables Semánticas (Light Mode) */
+  --bg-canvas: #f4f6f8;
+  --bg-surface: #ffffff;
+  --text-strong: #1e293b;
+  --text-subtle: #64748b;
+  --divider: #e2e8f0;
+
+  --shadow-md-tinte: rgba(6, 43, 91, 0.1);
+  --shadow-md-tinte-sub: rgba(6, 43, 91, 0.06);
+  --shadow-lg-tinte: rgba(6, 43, 91, 0.13);
+  --shadow-lg-tinte-sub: rgba(6, 43, 91, 0.08);
+
+  --sidebar-bg: #062b5b;
+  --sidebar-deep: #041e40;
+  --sidebar-text: rgba(255, 255, 255, 0.65);
+}
+
+.dark {
+  /* Variables Semánticas (Dark Mode) */
+  --bg-canvas: #091124;
+  --bg-surface: #101c34;
+  --text-strong: #f1f5f9;
+  --text-subtle: #94a3b8;
+  --divider: #1e293b;
+
+  --shadow-md-tinte: rgba(0, 0, 0, 0.25);
+  --shadow-md-tinte-sub: rgba(0, 0, 0, 0.15);
+  --shadow-lg-tinte: rgba(0, 0, 0, 0.3);
+  --shadow-lg-tinte-sub: rgba(0, 0, 0, 0.2);
+
+  --sidebar-bg: #040b17;
+  --sidebar-deep: #02060d;
+  --sidebar-text: rgba(255, 255, 255, 0.6);
+}
+
+@theme {
+  /* Configuración del Tema Tailwind CSS v4 */
+  --color-navy-deep: var(--color-corp-navy-deep);
+  --color-navy-mid: var(--color-corp-navy-mid);
+  --color-navy-bright: var(--color-corp-navy-bright);
+  --color-green-success: var(--color-servialco-green);
+  --color-amber-warning: var(--color-alert-amber);
+  --color-red-danger: var(--color-alert-red);
+  --color-orange-prorrogas: var(--color-alert-orange);
+  --color-purple-accent: var(--color-accent-purple);
+  --color-teal-accent: var(--color-accent-teal);
+
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-nunito: "Nunito Sans", sans-serif;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.06), 0 1px 1px rgba(0, 0, 0, 0.04);
+  --shadow-md:
+    0 4px 8px -2px var(--shadow-md-tinte), 0 2px 4px -2px
+    var(--shadow-md-tinte-sub);
+  --shadow-lg:
+    0 12px 24px -6px var(--shadow-lg-tinte), 0 4px 8px -4px
+    var(--shadow-lg-tinte-sub);
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 20px;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  background-image: radial-gradient(var(--divider) 1px, transparent 1px);
+  background-size: 16px 16px;
+  color: var(--text-strong);
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* Transiciones personalizadas */
+.transition-expo {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  transition-duration: 150ms;
+}
+
+.transition-expo-slow {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  transition-duration: 220ms;
+}
+
+/* Animación de clics */
+.active-press:active {
+  transform: scale(0.97);
+}
+
+/* Elevación hover */
+.hover-elevate {
+  transition:
+    transform 150ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.hover-elevate:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
